@@ -1,0 +1,151 @@
+review_id,restaurant_name,restaurant_category,location_area,review_date,customer_name,pizza_ordered,rating,review_title,review_text,food_quality,service_rating,ambience_rating,price_paid_inr,delivery_or_dine_in,review_source,helpful_votes,owner_response
+REV0001,Crust & Co.,Italian,Riverside,2025-05-21,Sara H.,Pepperoni,1,Very poor experience,Very disappointing. The pizza was cold and poorly prepared.,1,1,1,599,Dine-in,In-person Feedback,14,No
+REV0002,Firestone Pizza,Wood-Fired,Northside,2025-01-04,Meera W.,Veggie Supreme,5,Highly recommended,Excellent crust and fresh toppings. Everything tasted delicious.,4,5,4,449,Delivery,Food Delivery App,2,No
+REV0003,Crust & Co.,Italian,Riverside,2025-07-13,Rohan R.,BBQ Chicken,5,Highly recommended,Perfect balance of cheese and sauce. One of the best pizzas nearby.,4,5,4,499,Delivery,In-person Feedback,40,No
+REV0004,Slice Station,Fast Casual,City Center,2025-04-18,Arjun W.,Farmhouse,4,Great option,Good food and a clean restaurant. I would recommend it.,5,4,4,199,Dine-in,Google,20,No
+REV0005,Firestone Pizza,Wood-Fired,Northside,2025-10-18,Vivaan G.,Hawaiian,1,Would not recommend,"Long wait, incorrect order, and unhelpful service.",2,1,2,499,Delivery,Restaurant Website,8,No
+REV0006,Crust & Co.,Italian,Riverside,2025-02-26,Kabir U.,Pepperoni,5,Excellent experience,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,4,4,599,Delivery,Food Delivery App,7,No
+REV0007,Mario's Oven,Italian,Old Town,2025-01-02,Arjun Q.,Pepperoni,2,Could be better,The service was slow and the toppings lacked freshness.,3,1,2,549,Dine-in,Google,23,No
+REV0008,The Cheese Wheel,Italian,West End,2025-10-18,Rohan C.,Hawaiian,1,Would not recommend,The crust was burnt and the ingredients did not taste fresh.,2,2,1,599,Takeaway,Restaurant Website,45,No
+REV0009,Mario's Oven,Italian,Old Town,2025-11-29,Neha O.,Mushroom,5,Excellent experience,Perfect balance of cheese and sauce. One of the best pizzas nearby.,4,5,5,199,Dine-in,Google,14,Yes
+REV0010,Bella Napoli,Italian,Downtown,2025-02-06,Dev H.,BBQ Chicken,5,Excellent experience,Great value and a wonderful dining experience.,5,5,4,249,Takeaway,In-person Feedback,22,No
+REV0011,Mario's Oven,Italian,Old Town,2025-01-28,Ananya B.,Veggie Supreme,4,Very tasty,Enjoyed the meal. The menu has plenty of choices.,4,5,4,399,Delivery,Restaurant Website,4,No
+REV0012,Crust & Co.,Italian,Riverside,2025-10-04,Aarav C.,Four Cheese,1,Would not recommend,Poor experience overall. Needs significant improvement.,1,1,2,199,Delivery,Food Delivery App,29,No
+REV0013,Mario's Oven,Italian,Old Town,2025-10-12,Kavya E.,Four Cheese,5,Highly recommended,Excellent crust and fresh toppings. Everything tasted delicious.,4,5,5,199,Takeaway,Google,11,Yes
+REV0014,Crust & Co.,Italian,Riverside,2025-05-01,Aditya D.,Spicy Peri Peri,5,Loved every bite,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,5,399,Delivery,Restaurant Website,42,No
+REV0015,Spice Route Pizza,Fusion,South Park,2025-02-07,Aarav O.,Spicy Peri Peri,3,Average experience,Food was okay. Service and atmosphere could be improved.,2,3,3,399,Dine-in,In-person Feedback,34,No
+REV0016,Bella Napoli,Italian,Downtown,2025-10-11,Aisha V.,Farmhouse,5,Loved every bite,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,5,349,Takeaway,Food Delivery App,32,No
+REV0017,Firestone Pizza,Wood-Fired,Northside,2025-01-27,Rohan U.,Veggie Supreme,5,Highly recommended,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,5,599,Dine-in,Google,4,Yes
+REV0018,Bella Napoli,Italian,Downtown,2025-10-26,Ira E.,Veggie Supreme,5,Loved every bite,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,4,449,Takeaway,In-person Feedback,39,Yes
+REV0019,The Cheese Wheel,Italian,West End,2025-04-01,Priya A.,Pepperoni,5,Highly recommended,Excellent crust and fresh toppings. Everything tasted delicious.,5,4,5,349,Dine-in,In-person Feedback,22,No
+REV0020,The Cheese Wheel,Italian,West End,2025-12-04,Ishaan M.,Paneer Tikka,3,It's okay,Food was okay. Service and atmosphere could be improved.,2,2,3,299,Takeaway,Food Delivery App,2,Yes
+REV0021,Mario's Oven,Italian,Old Town,2025-06-10,Priya T.,Mushroom,3,Average experience,"Reasonable option, although the wait was longer than expected.",2,3,3,499,Dine-in,Food Delivery App,39,No
+REV0022,Crust & Co.,Italian,Riverside,2025-06-03,Dev J.,Veggie Supreme,5,Highly recommended,Great value and a wonderful dining experience.,5,5,5,499,Takeaway,Google,19,No
+REV0023,The Cheese Wheel,Italian,West End,2025-10-24,Tara U.,Paneer Tikka,4,Worth a visit,Nice flavors and a crispy crust. Service could be a little faster.,3,4,4,249,Dine-in,Food Delivery App,14,Yes
+REV0024,Slice Station,Fast Casual,City Center,2025-05-06,Kavya T.,Farmhouse,1,Avoid for now,Poor experience overall. Needs significant improvement.,1,1,1,249,Delivery,Restaurant Website,11,No
+REV0025,Bella Napoli,Italian,Downtown,2025-03-04,Reyansh E.,Hawaiian,4,Worth a visit,Enjoyed the meal. The menu has plenty of choices.,4,4,4,399,Takeaway,In-person Feedback,40,Yes
+REV0026,Firestone Pizza,Wood-Fired,Northside,2025-05-27,Sara I.,Paneer Tikka,4,Very tasty,Enjoyed the meal. The menu has plenty of choices.,4,4,3,499,Delivery,Food Delivery App,34,No
+REV0027,Mario's Oven,Italian,Old Town,2025-08-04,Aditya Y.,Spicy Peri Peri,1,Disappointed,The crust was burnt and the ingredients did not taste fresh.,1,2,1,549,Dine-in,Food Delivery App,27,No
+REV0028,Bella Napoli,Italian,Downtown,2025-12-09,Aditya X.,Pepperoni,4,Great option,"Really good pizza with generous toppings. Slightly busy, but worth it.",4,4,5,299,Dine-in,Food Delivery App,24,No
+REV0029,The Cheese Wheel,Italian,West End,2025-06-22,Aditya I.,Veggie Supreme,4,Very tasty,Good food and a clean restaurant. I would recommend it.,4,3,3,199,Dine-in,Restaurant Website,1,Yes
+REV0030,The Cheese Wheel,Italian,West End,2025-12-09,Ananya S.,Four Cheese,2,Could be better,The service was slow and the toppings lacked freshness.,2,1,1,399,Takeaway,In-person Feedback,25,Yes
+REV0031,Crust & Co.,Italian,Riverside,2025-11-18,Sara D.,BBQ Chicken,4,Very tasty,"Really good pizza with generous toppings. Slightly busy, but worth it.",5,4,3,499,Delivery,Google,27,No
+REV0032,Spice Route Pizza,Fusion,South Park,2025-08-11,Meera X.,Mushroom,5,Highly recommended,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,4,5,549,Dine-in,In-person Feedback,36,No
+REV0033,Urban Dough,Fast Casual,East Market,2025-06-16,Meera P.,Four Cheese,1,Disappointed,Very disappointing. The pizza was cold and poorly prepared.,2,1,1,349,Takeaway,In-person Feedback,31,Yes
+REV0034,Spice Route Pizza,Fusion,South Park,2025-09-09,Reyansh Z.,Margherita,4,Good experience,Good food and a clean restaurant. I would recommend it.,5,4,5,599,Takeaway,Food Delivery App,27,No
+REV0035,Urban Dough,Fast Casual,East Market,2025-05-19,Aisha I.,Four Cheese,5,Amazing pizza!,"Fantastic pizza, friendly staff, and quick service. Will visit again.",5,5,5,599,Takeaway,Food Delivery App,6,Yes
+REV0036,Firestone Pizza,Wood-Fired,Northside,2025-04-02,Aisha A.,Mushroom,3,Decent meal,Average experience. The crust was good but the toppings were uneven.,3,2,2,399,Delivery,In-person Feedback,28,No
+REV0037,Slice Station,Fast Casual,City Center,2025-05-10,Kavya D.,Farmhouse,5,Excellent experience,"Fantastic pizza, friendly staff, and quick service. Will visit again.",5,5,4,349,Dine-in,In-person Feedback,38,Yes
+REV0038,Mario's Oven,Italian,Old Town,2025-08-15,Aisha S.,Veggie Supreme,4,Very tasty,Good food and a clean restaurant. I would recommend it.,3,4,4,299,Takeaway,Google,10,Yes
+REV0039,Mario's Oven,Italian,Old Town,2025-11-01,Kavya J.,Margherita,4,Good experience,Nice flavors and a crispy crust. Service could be a little faster.,4,4,5,249,Takeaway,Restaurant Website,41,Yes
+REV0040,Firestone Pizza,Wood-Fired,Northside,2025-02-06,Diya F.,BBQ Chicken,5,Highly recommended,Great value and a wonderful dining experience.,5,5,5,249,Takeaway,Google,27,No
+REV0041,Firestone Pizza,Wood-Fired,Northside,2025-04-28,Samar S.,Margherita,1,Avoid for now,The crust was burnt and the ingredients did not taste fresh.,1,2,2,249,Delivery,Food Delivery App,26,No
+REV0042,Urban Dough,Fast Casual,East Market,2025-03-24,Vivaan N.,Hawaiian,5,Highly recommended,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,4,499,Takeaway,Google,42,No
+REV0043,Mario's Oven,Italian,Old Town,2025-09-23,Neha T.,Hawaiian,1,Would not recommend,The crust was burnt and the ingredients did not taste fresh.,1,2,1,199,Takeaway,Restaurant Website,45,Yes
+REV0044,Firestone Pizza,Wood-Fired,Northside,2025-10-10,Priya C.,Four Cheese,4,Worth a visit,Good food and a clean restaurant. I would recommend it.,5,4,5,549,Delivery,Restaurant Website,29,Yes
+REV0045,Mario's Oven,Italian,Old Town,2025-11-03,Dev X.,Pepperoni,3,Room for improvement,"The pizza was decent, but nothing particularly memorable.",3,3,4,299,Delivery,In-person Feedback,22,No
+REV0046,Mario's Oven,Italian,Old Town,2025-06-14,Ishaan W.,Four Cheese,4,Great option,Enjoyed the meal. The menu has plenty of choices.,4,5,4,549,Dine-in,Restaurant Website,32,No
+REV0047,Crust & Co.,Italian,Riverside,2025-08-14,Ananya Q.,Hawaiian,5,Amazing pizza!,Great value and a wonderful dining experience.,5,5,5,249,Delivery,In-person Feedback,20,No
+REV0048,Bella Napoli,Italian,Downtown,2025-05-01,Aisha H.,Farmhouse,4,Very tasty,Good food and a clean restaurant. I would recommend it.,3,3,4,199,Delivery,Food Delivery App,23,No
+REV0049,Slice Station,Fast Casual,City Center,2025-07-30,Samar V.,Pepperoni,3,Decent meal,"Reasonable option, although the wait was longer than expected.",4,3,3,549,Takeaway,Food Delivery App,29,No
+REV0050,Bella Napoli,Italian,Downtown,2025-08-27,Aisha V.,Mushroom,5,Loved every bite,Great value and a wonderful dining experience.,5,5,5,349,Delivery,In-person Feedback,6,Yes
+REV0051,Mario's Oven,Italian,Old Town,2025-10-22,Aisha W.,BBQ Chicken,4,Worth a visit,Enjoyed the meal. The menu has plenty of choices.,4,4,4,349,Takeaway,Restaurant Website,39,No
+REV0052,Slice Station,Fast Casual,City Center,2025-11-18,Diya J.,Hawaiian,4,Good experience,Good food and a clean restaurant. I would recommend it.,4,4,4,299,Takeaway,Food Delivery App,33,No
+REV0053,Slice Station,Fast Casual,City Center,2025-09-04,Aisha X.,Paneer Tikka,3,Decent meal,"Reasonable option, although the wait was longer than expected.",4,3,2,499,Dine-in,Food Delivery App,34,Yes
+REV0054,Spice Route Pizza,Fusion,South Park,2025-12-11,Arjun S.,Veggie Supreme,4,Very tasty,Good food and a clean restaurant. I would recommend it.,5,4,3,549,Takeaway,Food Delivery App,41,No
+REV0055,Crust & Co.,Italian,Riverside,2025-01-20,Aisha P.,Farmhouse,2,Below expectations,Expected better quality for the price. Probably won't return soon.,3,3,2,499,Takeaway,Google,31,No
+REV0056,Firestone Pizza,Wood-Fired,Northside,2025-07-09,Ishaan O.,Hawaiian,1,Disappointed,Very disappointing. The pizza was cold and poorly prepared.,1,1,1,249,Delivery,Google,42,Yes
+REV0057,Bella Napoli,Italian,Downtown,2025-06-20,Sara E.,Spicy Peri Peri,1,Would not recommend,The crust was burnt and the ingredients did not taste fresh.,1,1,1,299,Dine-in,Food Delivery App,11,Yes
+REV0058,Bella Napoli,Italian,Downtown,2025-07-03,Sara S.,Paneer Tikka,2,Disappointing visit,The restaurant was crowded and the order was incorrect.,3,1,1,549,Delivery,Food Delivery App,32,Yes
+REV0059,Spice Route Pizza,Fusion,South Park,2025-11-11,Diya X.,Mushroom,4,Worth a visit,Enjoyed the meal. The menu has plenty of choices.,4,3,5,549,Dine-in,Google,20,Yes
+REV0060,Crust & Co.,Italian,Riverside,2025-11-16,Samar R.,Paneer Tikka,2,Below expectations,Pizza arrived lukewarm and the crust was too hard.,3,2,3,549,Dine-in,In-person Feedback,21,No
+REV0061,Mario's Oven,Italian,Old Town,2025-02-18,Vivaan N.,Paneer Tikka,4,Good experience,"Really good pizza with generous toppings. Slightly busy, but worth it.",3,3,5,249,Takeaway,Food Delivery App,8,Yes
+REV0062,Urban Dough,Fast Casual,East Market,2025-07-30,Neha V.,Veggie Supreme,5,Amazing pizza!,"Fantastic pizza, friendly staff, and quick service. Will visit again.",5,5,5,249,Delivery,Food Delivery App,7,No
+REV0063,The Cheese Wheel,Italian,West End,2025-10-15,Tara T.,Mushroom,5,Amazing pizza!,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,4,299,Dine-in,In-person Feedback,4,Yes
+REV0064,Bella Napoli,Italian,Downtown,2025-09-29,Ishaan M.,Veggie Supreme,2,Not worth the wait,Expected better quality for the price. Probably won't return soon.,3,1,1,299,Dine-in,Google,43,Yes
+REV0065,Firestone Pizza,Wood-Fired,Northside,2025-08-06,Kavya T.,Hawaiian,4,Good experience,Enjoyed the meal. The menu has plenty of choices.,3,4,5,599,Takeaway,Food Delivery App,2,Yes
+REV0066,Mario's Oven,Italian,Old Town,2025-01-29,Aarav G.,BBQ Chicken,5,Loved every bite,Excellent crust and fresh toppings. Everything tasted delicious.,4,5,5,299,Dine-in,In-person Feedback,34,Yes
+REV0067,Urban Dough,Fast Casual,East Market,2025-01-22,Priya A.,Hawaiian,2,Below expectations,Expected better quality for the price. Probably won't return soon.,1,3,1,449,Dine-in,In-person Feedback,44,No
+REV0068,Crust & Co.,Italian,Riverside,2025-02-24,Sara N.,Spicy Peri Peri,4,Very tasty,Nice flavors and a crispy crust. Service could be a little faster.,4,4,3,599,Takeaway,Google,33,Yes
+REV0069,Urban Dough,Fast Casual,East Market,2025-11-27,Kabir H.,Farmhouse,4,Good experience,"Really good pizza with generous toppings. Slightly busy, but worth it.",4,5,5,549,Takeaway,Food Delivery App,40,No
+REV0070,Slice Station,Fast Casual,City Center,2025-08-29,Reyansh U.,BBQ Chicken,4,Very tasty,Enjoyed the meal. The menu has plenty of choices.,4,3,3,449,Delivery,Google,41,Yes
+REV0071,Mario's Oven,Italian,Old Town,2025-10-11,Diya O.,Spicy Peri Peri,4,Good experience,Enjoyed the meal. The menu has plenty of choices.,3,4,3,599,Takeaway,Restaurant Website,2,Yes
+REV0072,Spice Route Pizza,Fusion,South Park,2025-09-26,Dev T.,Pepperoni,5,Highly recommended,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,4,5,249,Delivery,Google,35,No
+REV0073,Firestone Pizza,Wood-Fired,Northside,2025-12-03,Tara E.,Paneer Tikka,3,It's okay,Average experience. The crust was good but the toppings were uneven.,4,2,3,599,Delivery,Food Delivery App,8,Yes
+REV0074,Mario's Oven,Italian,Old Town,2025-01-10,Neha J.,Pepperoni,4,Good experience,Nice flavors and a crispy crust. Service could be a little faster.,4,3,4,249,Takeaway,Google,42,No
+REV0075,Slice Station,Fast Casual,City Center,2025-03-20,Meera F.,Spicy Peri Peri,4,Worth a visit,Nice flavors and a crispy crust. Service could be a little faster.,4,4,5,349,Takeaway,Restaurant Website,19,No
+REV0076,The Cheese Wheel,Italian,West End,2025-10-20,Reyansh O.,BBQ Chicken,4,Worth a visit,Good food and a clean restaurant. I would recommend it.,3,5,4,599,Dine-in,Google,18,Yes
+REV0077,Slice Station,Fast Casual,City Center,2025-09-20,Kabir N.,Farmhouse,3,It's okay,"The pizza was decent, but nothing particularly memorable.",3,3,3,499,Dine-in,Food Delivery App,14,Yes
+REV0078,Urban Dough,Fast Casual,East Market,2025-11-29,Vivaan Z.,Pepperoni,5,Loved every bite,Great value and a wonderful dining experience.,5,4,4,199,Delivery,Restaurant Website,9,No
+REV0079,Crust & Co.,Italian,Riverside,2025-05-02,Aisha D.,Margherita,5,Loved every bite,Great value and a wonderful dining experience.,5,4,5,299,Delivery,In-person Feedback,0,No
+REV0080,The Cheese Wheel,Italian,West End,2025-04-06,Rohan Q.,Paneer Tikka,4,Very tasty,Enjoyed the meal. The menu has plenty of choices.,4,4,3,449,Dine-in,Food Delivery App,15,Yes
+REV0081,Urban Dough,Fast Casual,East Market,2025-06-30,Ira K.,Pepperoni,2,Could be better,The restaurant was crowded and the order was incorrect.,1,2,2,199,Dine-in,Google,20,No
+REV0082,Mario's Oven,Italian,Old Town,2025-10-06,Kavya I.,Margherita,5,Loved every bite,Perfect balance of cheese and sauce. One of the best pizzas nearby.,4,5,5,499,Takeaway,In-person Feedback,24,No
+REV0083,Slice Station,Fast Casual,City Center,2025-09-12,Neha Z.,Mushroom,4,Very tasty,Nice flavors and a crispy crust. Service could be a little faster.,5,4,4,249,Dine-in,Food Delivery App,42,No
+REV0084,Firestone Pizza,Wood-Fired,Northside,2025-08-07,Meera W.,Hawaiian,4,Worth a visit,Good food and a clean restaurant. I would recommend it.,3,3,5,449,Takeaway,Restaurant Website,1,Yes
+REV0085,Spice Route Pizza,Fusion,South Park,2025-02-04,Sara Y.,Paneer Tikka,1,Avoid for now,The crust was burnt and the ingredients did not taste fresh.,1,2,1,299,Takeaway,Food Delivery App,25,No
+REV0086,Firestone Pizza,Wood-Fired,Northside,2025-02-28,Aarav X.,Pepperoni,3,Decent meal,"Reasonable option, although the wait was longer than expected.",3,3,4,349,Dine-in,Restaurant Website,4,No
+REV0087,Slice Station,Fast Casual,City Center,2025-08-16,Rohan Z.,Paneer Tikka,5,Highly recommended,"Fantastic pizza, friendly staff, and quick service. Will visit again.",5,5,4,349,Dine-in,Restaurant Website,31,Yes
+REV0088,Urban Dough,Fast Casual,East Market,2025-07-08,Reyansh Z.,Mushroom,4,Very tasty,Enjoyed the meal. The menu has plenty of choices.,5,5,5,249,Dine-in,Food Delivery App,41,Yes
+REV0089,Spice Route Pizza,Fusion,South Park,2025-09-22,Neha E.,Mushroom,4,Great option,Nice flavors and a crispy crust. Service could be a little faster.,4,4,4,449,Takeaway,Restaurant Website,22,No
+REV0090,Crust & Co.,Italian,Riverside,2025-11-22,Ira I.,Pepperoni,3,Average experience,Food was okay. Service and atmosphere could be improved.,4,2,2,249,Dine-in,Food Delivery App,41,Yes
+REV0091,Mario's Oven,Italian,Old Town,2025-01-16,Kavya U.,Mushroom,4,Good experience,Good food and a clean restaurant. I would recommend it.,4,3,3,299,Delivery,In-person Feedback,30,No
+REV0092,The Cheese Wheel,Italian,West End,2025-03-15,Vivaan W.,Paneer Tikka,3,Average experience,Food was okay. Service and atmosphere could be improved.,3,4,2,399,Delivery,Restaurant Website,9,Yes
+REV0093,Bella Napoli,Italian,Downtown,2025-07-16,Tara N.,Four Cheese,3,It's okay,"Reasonable option, although the wait was longer than expected.",4,4,4,399,Delivery,Google,5,No
+REV0094,Spice Route Pizza,Fusion,South Park,2025-04-21,Samar L.,Margherita,5,Amazing pizza!,Excellent crust and fresh toppings. Everything tasted delicious.,4,5,5,399,Takeaway,Food Delivery App,48,No
+REV0095,Urban Dough,Fast Casual,East Market,2025-01-27,Samar R.,Four Cheese,1,Avoid for now,The crust was burnt and the ingredients did not taste fresh.,2,1,1,249,Delivery,Food Delivery App,21,No
+REV0096,Slice Station,Fast Casual,City Center,2025-09-18,Aditya Q.,Margherita,3,Average experience,"Reasonable option, although the wait was longer than expected.",3,3,3,449,Dine-in,In-person Feedback,39,No
+REV0097,Urban Dough,Fast Casual,East Market,2025-09-18,Ira P.,Spicy Peri Peri,4,Worth a visit,"Really good pizza with generous toppings. Slightly busy, but worth it.",4,4,3,549,Delivery,Restaurant Website,46,Yes
+REV0098,Spice Route Pizza,Fusion,South Park,2025-11-19,Tara Y.,Veggie Supreme,3,Decent meal,"The pizza was decent, but nothing particularly memorable.",3,3,4,299,Delivery,Restaurant Website,26,No
+REV0099,Bella Napoli,Italian,Downtown,2025-09-23,Ishaan R.,Paneer Tikka,5,Excellent experience,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,5,549,Dine-in,Restaurant Website,17,No
+REV0100,The Cheese Wheel,Italian,West End,2025-06-02,Aisha W.,Four Cheese,5,Excellent experience,Perfect balance of cheese and sauce. One of the best pizzas nearby.,4,5,5,449,Dine-in,Food Delivery App,2,No
+REV0101,Crust & Co.,Italian,Riverside,2025-08-15,Arjun X.,Hawaiian,3,It's okay,"The pizza was decent, but nothing particularly memorable.",4,3,3,199,Takeaway,Restaurant Website,40,Yes
+REV0102,Bella Napoli,Italian,Downtown,2025-06-19,Kavya D.,Pepperoni,2,Below expectations,The service was slow and the toppings lacked freshness.,2,2,2,199,Dine-in,Restaurant Website,34,Yes
+REV0103,Slice Station,Fast Casual,City Center,2025-04-01,Diya M.,Hawaiian,4,Good experience,"Really good pizza with generous toppings. Slightly busy, but worth it.",4,4,5,599,Takeaway,In-person Feedback,8,No
+REV0104,Firestone Pizza,Wood-Fired,Northside,2025-02-27,Vivaan F.,Hawaiian,3,Decent meal,Average experience. The crust was good but the toppings were uneven.,3,4,4,599,Delivery,Google,25,Yes
+REV0105,Slice Station,Fast Casual,City Center,2025-09-02,Vivaan H.,Margherita,5,Highly recommended,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,4,5,449,Takeaway,Restaurant Website,3,Yes
+REV0106,Spice Route Pizza,Fusion,South Park,2025-07-27,Dev W.,BBQ Chicken,3,It's okay,Average experience. The crust was good but the toppings were uneven.,3,3,4,449,Delivery,In-person Feedback,48,Yes
+REV0107,The Cheese Wheel,Italian,West End,2025-11-02,Rohan Q.,Hawaiian,5,Highly recommended,"Fantastic pizza, friendly staff, and quick service. Will visit again.",5,5,5,249,Takeaway,Restaurant Website,45,No
+REV0108,Crust & Co.,Italian,Riverside,2025-08-17,Diya O.,Pepperoni,5,Excellent experience,Excellent crust and fresh toppings. Everything tasted delicious.,5,5,4,349,Takeaway,Google,2,No
+REV0109,Urban Dough,Fast Casual,East Market,2025-10-05,Diya C.,Hawaiian,5,Amazing pizza!,Great value and a wonderful dining experience.,5,5,5,499,Delivery,Google,43,Yes
+REV0110,Urban Dough,Fast Casual,East Market,2025-10-03,Aditya Q.,Pepperoni,2,Not worth the wait,The restaurant was crowded and the order was incorrect.,3,3,2,349,Delivery,Food Delivery App,9,No
+REV0111,The Cheese Wheel,Italian,West End,2025-02-27,Diya Z.,Veggie Supreme,5,Amazing pizza!,Excellent crust and fresh toppings. Everything tasted delicious.,5,4,5,199,Delivery,In-person Feedback,14,Yes
+REV0112,Bella Napoli,Italian,Downtown,2025-05-29,Sara X.,Spicy Peri Peri,2,Not worth the wait,The service was slow and the toppings lacked freshness.,2,2,2,199,Takeaway,Restaurant Website,40,No
+REV0113,Spice Route Pizza,Fusion,South Park,2025-06-26,Aditya Z.,Mushroom,1,Disappointed,Poor experience overall. Needs significant improvement.,1,2,1,349,Delivery,Restaurant Website,29,Yes
+REV0114,Mario's Oven,Italian,Old Town,2025-10-13,Dev E.,Veggie Supreme,5,Loved every bite,Great value and a wonderful dining experience.,5,4,5,199,Delivery,In-person Feedback,43,Yes
+REV0115,Crust & Co.,Italian,Riverside,2025-10-28,Ira G.,Hawaiian,3,It's okay,Average experience. The crust was good but the toppings were uneven.,2,4,3,349,Delivery,Restaurant Website,35,No
+REV0116,Firestone Pizza,Wood-Fired,Northside,2025-10-01,Neha J.,BBQ Chicken,4,Worth a visit,Good food and a clean restaurant. I would recommend it.,4,4,4,499,Dine-in,Restaurant Website,47,Yes
+REV0117,Bella Napoli,Italian,Downtown,2025-10-27,Samar X.,Veggie Supreme,3,Average experience,"Reasonable option, although the wait was longer than expected.",4,3,4,599,Takeaway,Food Delivery App,16,No
+REV0118,Spice Route Pizza,Fusion,South Park,2025-06-30,Meera E.,Mushroom,4,Great option,"Really good pizza with generous toppings. Slightly busy, but worth it.",3,5,4,349,Dine-in,Restaurant Website,0,Yes
+REV0119,Spice Route Pizza,Fusion,South Park,2025-11-13,Tara P.,Hawaiian,4,Very tasty,Good food and a clean restaurant. I would recommend it.,5,4,3,599,Takeaway,In-person Feedback,11,Yes
+REV0120,Crust & Co.,Italian,Riverside,2025-05-04,Ishaan T.,Mushroom,4,Good experience,Good food and a clean restaurant. I would recommend it.,4,5,4,349,Delivery,Google,41,Yes
+REV0121,Crust & Co.,Italian,Riverside,2025-07-13,Ira P.,Margherita,4,Great option,Good food and a clean restaurant. I would recommend it.,5,3,3,349,Dine-in,In-person Feedback,17,Yes
+REV0122,Crust & Co.,Italian,Riverside,2025-05-24,Ira S.,Margherita,5,Loved every bite,Great value and a wonderful dining experience.,4,5,5,349,Takeaway,In-person Feedback,43,No
+REV0123,Mario's Oven,Italian,Old Town,2025-03-13,Rohan Q.,Paneer Tikka,5,Amazing pizza!,Perfect balance of cheese and sauce. One of the best pizzas nearby.,5,5,5,199,Takeaway,Food Delivery App,28,No
+REV0124,The Cheese Wheel,Italian,West End,2025-07-12,Priya F.,Spicy Peri Peri,4,Very tasty,"Really good pizza with generous toppings. Slightly busy, but worth it.",4,4,5,299,Takeaway,In-person Feedback,20,No
+REV0125,Crust & Co.,Italian,Riverside,2025-06-07,Reyansh L.,BBQ Chicken,2,Could be better,The restaurant was crowded and the order was incorrect.,3,3,1,199,Dine-in,Food Delivery App,35,Yes
+REV0126,Urban Dough,Fast Casual,East Market,2025-01-07,Aisha N.,Veggie Supreme,5,Amazing pizza!,"Fantastic pizza, friendly staff, and quick service. Will visit again.",5,5,5,549,Dine-in,Google,10,No
+REV0127,Firestone Pizza,Wood-Fired,Northside,2025-09-05,Rohan L.,BBQ Chicken,4,Worth a visit,Nice flavors and a crispy crust. Service could be a little faster.,4,3,5,449,Takeaway,In-person Feedback,21,No
+REV0128,Urban Dough,Fast Casual,East Market,2025-11-30,Tara E.,BBQ Chicken,4,Great option,Enjoyed the meal. The menu has plenty of choices.,4,4,5,349,Delivery,In-person Feedback,17,No
+REV0129,Urban Dough,Fast Casual,East Market,2025-10-16,Ishaan S.,Mushroom,2,Could be better,Expected better quality for the price. Probably won't return soon.,1,3,3,299,Takeaway,Food Delivery App,15,No
+REV0130,Slice Station,Fast Casual,City Center,2025-07-13,Rohan O.,Spicy Peri Peri,5,Excellent experience,Excellent crust and fresh toppings. Everything tasted delicious.,4,5,5,299,Takeaway,Google,36,No
+REV0131,Urban Dough,Fast Casual,East Market,2025-08-09,Ananya A.,Farmhouse,5,Highly recommended,Great value and a wonderful dining experience.,5,5,5,199,Delivery,Google,18,No
+REV0132,Crust & Co.,Italian,Riverside,2025-03-14,Neha J.,Paneer Tikka,2,Not worth the wait,Pizza arrived lukewarm and the crust was too hard.,2,3,2,249,Delivery,Google,45,Yes
+REV0133,Bella Napoli,Italian,Downtown,2025-11-28,Ananya V.,Pepperoni,5,Loved every bite,Great value and a wonderful dining experience.,5,5,5,299,Takeaway,In-person Feedback,25,Yes
+REV0134,The Cheese Wheel,Italian,West End,2025-08-08,Aditya A.,Four Cheese,4,Good experience,Good food and a clean restaurant. I would recommend it.,4,4,5,249,Delivery,In-person Feedback,33,No
+REV0135,Mario's Oven,Italian,Old Town,2025-10-28,Ananya L.,Paneer Tikka,4,Great option,Good food and a clean restaurant. I would recommend it.,3,4,4,249,Dine-in,Food Delivery App,44,Yes
+REV0136,Mario's Oven,Italian,Old Town,2025-03-12,Samar M.,Veggie Supreme,4,Worth a visit,Good food and a clean restaurant. I would recommend it.,4,4,4,549,Takeaway,Google,22,Yes
+REV0137,Spice Route Pizza,Fusion,South Park,2025-07-16,Ira Q.,Hawaiian,2,Below expectations,The service was slow and the toppings lacked freshness.,1,1,2,399,Dine-in,Food Delivery App,14,No
+REV0138,Slice Station,Fast Casual,City Center,2025-10-17,Kavya R.,Mushroom,5,Amazing pizza!,Great value and a wonderful dining experience.,5,5,5,249,Takeaway,Restaurant Website,19,Yes
+REV0139,Spice Route Pizza,Fusion,South Park,2025-02-14,Reyansh D.,Four Cheese,3,Room for improvement,Average experience. The crust was good but the toppings were uneven.,3,2,3,599,Delivery,Restaurant Website,20,No
+REV0140,Firestone Pizza,Wood-Fired,Northside,2025-09-21,Ananya E.,Veggie Supreme,4,Good experience,Nice flavors and a crispy crust. Service could be a little faster.,4,4,5,549,Dine-in,Food Delivery App,40,No
+REV0141,Mario's Oven,Italian,Old Town,2025-11-21,Rohan M.,Mushroom,4,Good experience,"Really good pizza with generous toppings. Slightly busy, but worth it.",3,5,4,249,Takeaway,In-person Feedback,13,No
+REV0142,The Cheese Wheel,Italian,West End,2025-06-15,Aisha K.,Mushroom,4,Worth a visit,"Really good pizza with generous toppings. Slightly busy, but worth it.",4,3,3,299,Delivery,In-person Feedback,0,No
+REV0143,The Cheese Wheel,Italian,West End,2025-03-09,Aisha F.,BBQ Chicken,5,Amazing pizza!,"Fantastic pizza, friendly staff, and quick service. Will visit again.",4,5,5,349,Delivery,Google,45,Yes
+REV0144,Bella Napoli,Italian,Downtown,2025-02-09,Kabir S.,Four Cheese,3,Decent meal,"Reasonable option, although the wait was longer than expected.",3,4,2,349,Delivery,Google,46,Yes
+REV0145,Crust & Co.,Italian,Riverside,2025-06-03,Kabir M.,Pepperoni,3,Decent meal,Food was okay. Service and atmosphere could be improved.,3,3,4,549,Dine-in,Google,6,Yes
+REV0146,Crust & Co.,Italian,Riverside,2025-07-16,Neha N.,Paneer Tikka,4,Great option,Good food and a clean restaurant. I would recommend it.,3,4,4,599,Takeaway,Restaurant Website,47,No
+REV0147,Firestone Pizza,Wood-Fired,Northside,2025-05-03,Kavya M.,Farmhouse,4,Worth a visit,Good food and a clean restaurant. I would recommend it.,4,5,5,449,Takeaway,Restaurant Website,48,No
+REV0148,Crust & Co.,Italian,Riverside,2025-02-04,Aarav I.,Four Cheese,1,Avoid for now,Poor experience overall. Needs significant improvement.,1,1,1,399,Dine-in,Food Delivery App,5,Yes
+REV0149,Slice Station,Fast Casual,City Center,2025-07-20,Samar U.,Farmhouse,4,Worth a visit,"Really good pizza with generous toppings. Slightly busy, but worth it.",4,3,5,199,Delivery,Restaurant Website,7,Yes
+REV0150,Slice Station,Fast Casual,City Center,2025-03-25,Kavya L.,Mushroom,5,Highly recommended,Excellent crust and fresh toppings. Everything tasted delicious.,4,5,5,399,Takeaway,Google,16,Yes
